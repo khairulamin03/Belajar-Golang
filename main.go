@@ -7,6 +7,11 @@ import (
 
 func main() {
 
+	var nilai int
+	fmt.Print("Masukkan NIlai : ")
+	fmt.Scanln(&nilai)
+
+
 	fmt.Printf("Hello, World! \n\n")
 	// Data Types =====================
 	fmt.Println("Data Types and Constants : ")
@@ -27,6 +32,11 @@ func main() {
 	// Slice ==========================
 	fmt.Println("Slice : ")
 	fundamentals.Slice()
+	// ================================
+
+	// Percabangan ====================
+	fmt.Println("Percabangan : ")
+	fundamentals.Percabangan(nilai)
 	// ================================
 
 }
