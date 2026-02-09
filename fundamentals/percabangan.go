@@ -1,5 +1,7 @@
 package fundamentals
 
+import "fmt"
+
 func Percabangan(nilai int) {
 	// Percabangan If-Else
 	var grade string = ""
@@ -23,4 +25,7 @@ func Percabangan(nilai int) {
 	default:
 		println("Invalid grade.")
 	}
+
+	fmt.Printf("\n")
+
 }

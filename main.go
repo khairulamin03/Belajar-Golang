@@ -8,8 +8,12 @@ import (
 func main() {
 
 	var nilai int
+	var huruf string
 	fmt.Print("Masukkan NIlai : ")
 	fmt.Scanln(&nilai)
+
+	fmt.Print("Masukkan Huruf : ")
+	fmt.Scanln(&huruf)
 
 
 	fmt.Printf("Hello, World! \n\n")
@@ -37,6 +41,10 @@ func main() {
 	// Percabangan ====================
 	fmt.Println("Percabangan : ")
 	fundamentals.Percabangan(nilai)
+	// ================================
+	// Loop ===========================
+	fmt.Println("Loop : ")
+	fundamentals.Loop(huruf)
 	// ================================
 
 }
